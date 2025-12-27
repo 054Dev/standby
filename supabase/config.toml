@@ -1,4 +1,4 @@
-project_id = "ltdbdamencicjnwfqvkm"
+project_id = "stvlbtfshjxkzkbqhivd"
 
 [functions.send-notification]
 verify_jwt = true
